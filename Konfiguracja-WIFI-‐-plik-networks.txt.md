@@ -1,0 +1,4 @@
+#ssid password
+DOMAP PRINTER1102
+Zyxel_1361 7*78X337d37
+APPRO ab12ab12ab
