@@ -1,1 +1,1 @@
-Welcome to the morsebox wiki!
+Instrukcje oraz przykładowe pliki konfiguracyjne na kartę MorseBOX
