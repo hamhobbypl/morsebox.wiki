@@ -12,6 +12,7 @@ D26 do masy przez 10k
 R6 do D27 modułu ESP32
 i to wszystko za R6 musisz na pająku lub jakiejś małej płyteczce ogarnąć
 Tzn. R6, U3, D1, C4, J3
+
 D1 zabezpiecza U3 od WCZ możesz pominąć jak masz instalację ok
 najwyżej zjara Ci się U3 😉, jak się jednak coś wyindukuje
 
