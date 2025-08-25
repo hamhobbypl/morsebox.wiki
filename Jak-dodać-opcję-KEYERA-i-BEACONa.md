@@ -9,7 +9,7 @@ D26 do masy przez 10k
 ![D26_GND](https://github.com/user-attachments/assets/7e72849b-cb03-4454-af12-20c2b4456429)
 
 **Operacja 2:**
-R6 do D27
+R6 do D27 modułu ESP32
 i to wszystko za R6 musisz na pająku lub jakiejś małej płyteczce ogarnąć
 Tzn. R6, U3, D1, C4, J3
 D1 zabezpiecza U3 od WCZ możesz pominąć jak masz instalację ok
