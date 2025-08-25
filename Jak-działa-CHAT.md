@@ -1,2 +1,2 @@
-Czat działa przez internet. Możesz korzystać z pokoi prywatnych lub publicznych w celu komunikacji z innymi użytkownikami.
+Czat działa przez internet. Możesz korzystać z pokoi prywatnych lub publicznych w celu komunikacji z innymi użytkownikami. Możecie być na różnym poziomie, a pomimo to skutecznie komunikować się przy użyciu kodu morsa.
 Film omawiający tę funkcjonalność: https://youtu.be/DHyJ-UOmI7o
