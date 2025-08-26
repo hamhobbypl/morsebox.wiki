@@ -1,4 +1,5 @@
-22
-14
-10
-CQ CQ CQ CALL8SIGN TEST
+W pliku beacon.txt są 4 linie
+22 - prędkość nadawania znaku
+14 - prędkość nadawania skuteczna z uwzględnieniem zwiększonych odstępów
+10 - interwał co ile sekund nadawany jest komunikat
+CQ CQ CQ CALL8SIGN TEST - nadawany komunikat
