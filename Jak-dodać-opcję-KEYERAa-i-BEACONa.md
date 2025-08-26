@@ -1,4 +1,4 @@
-Jeśli chcesz dodać opcje keyaera i beacaona do urządzenia które nie posiada gniazda TRX musisz wykonać poniższą modyfikację hardware.
+Jeśli chcesz dodać opcje keyaera i beacaona do urządzenia które nie posiada gniazda TRX musisz wykonać poniższą modyfikację hardware. Po tej modyfikacji w głównym menu pokażą Ci się wszystkie moduły.
 
 
 PINOUT Modułu ESP32
