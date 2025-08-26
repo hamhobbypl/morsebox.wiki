@@ -1,3 +1,4 @@
+W pliku keyer.txt zamieszczamy makra do użycia w QSO
 CQ CQ CQ DE CALL8SIGN CALL8SIGN KN
 UR RST 599 599
 HR OP MARIO MARIO
