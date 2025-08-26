@@ -1,3 +1,5 @@
+Plik ten jest konieczny do połączenia WiFi
+Format jak niżej tzn. nazwa access pointa wifi i hasło
 #ssid password
 DOMAP PRINTER1102
 Zyxel_1361 7*78X337d37
