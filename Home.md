@@ -10,3 +10,5 @@ Złącze „TRX” jack 3,5mm – podłączenie do tranceivera do złącza klucz
 
 Zasilanie USBC 5V DC 1000mA
 
+Film z wersji 5 omawiający pozostałe funkcje: https://youtu.be/SKYY0fMZa9M?si=7nfEo5wuas7iSE_V
+
