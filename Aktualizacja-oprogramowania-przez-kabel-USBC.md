@@ -4,3 +4,5 @@ Instrukcja aktualizacji przez kabel USBC gdyby coś poszło nie tak przez WIFI l
 
 Te pliki będą potrzebne oprócz firmware.bin
 https://github.com/hamhobbypl/morsebox/blob/main/Firmware/upg_via_cable.zip
+
+link do esspresif https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html
