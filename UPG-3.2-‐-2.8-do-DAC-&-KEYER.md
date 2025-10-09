@@ -1,3 +1,5 @@
+Po modyfikacji zasilamy przez nowe USBC. Głośniczek 4 Ohm, będzie grał najgłośniej. 
+
 1. Wlutuj do małej płytki złącze kołkowe żeńskie.
 2. Dolutuj małą płytkę do płyty głównej. Jeśli mała płytka będzie gdzieś dotykała płyty głównej zadbaj o od izolowanie punktów lutowniczych itp.
 3. Wlutuj do płyty rozszerzającej złącze kołkowe męskie.
